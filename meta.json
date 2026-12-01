@@ -5,10 +5,10 @@
     "track": "estell",
     "hidden": true,
     "key": "estell-beta-key",
-    "assemblyVersion": "15.0.4.1-81-g30c2df2e1-estell.57",
+    "assemblyVersion": "15.0.4.1-82-g74111364c-estell.58",
     "runtimeVersion": "10.0.14",
     "runtimeRequired": true,
-    "supportedGameVer": "2026.11.03.0000.0000",
+    "supportedGameVer": "2026.11.25.0000.0000",
     "isApplicableForCurrentGameVer": true
   }
 }
